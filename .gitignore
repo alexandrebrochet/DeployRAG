@@ -1,0 +1,57 @@
+
+# Environnements virtuels
+.venv/
+.venv-test/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# IDE et outils de developpement
+.vscode/
+.idea/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tests et couverture
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Modeles et caches locaux
+.cache/
+models/
+
+# Donnees generees
+data/raw/*
+data/processed/*
+vectorstore/faiss/*
+
+# Conservation des dossiers vides
+!.gitkeep
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Documents personnels
+Documents_perso/

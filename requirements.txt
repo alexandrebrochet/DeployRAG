@@ -1,0 +1,37 @@
+
+# ==================================================
+# RagLLM - Puls-Events
+# Python 3.12.10
+# ==================================================
+
+# Orchestration RAG
+langchain
+langchain-core
+langchain-huggingface
+langchain-mistralai==1.2.0
+langchain-text-splitters
+
+# Modeles et vectorisation
+mistralai==3.11.0
+sentence-transformers
+faiss-cpu
+
+# Collecte et traitement des donnees
+numpy
+pandas
+requests
+beautifulsoup4
+
+# API REST
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# Configuration
+python-dotenv
+
+# Tests et evaluation
+pytest
+pytest-cov
+httpx
