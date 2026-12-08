@@ -323,3 +323,11 @@ des performances finales du système RAG.
 Alexandre Brochet
 
 Projet réalisé dans le cadre d'une formation OpenClassrooms.
+
+
+### Résultats des tests
+
+- Tests de preprocessing et de validation des données : 27/27
+- Tests de validation des embeddings : 9/9
+- Total : 36/36
+- Taux de réussite : 100 %
