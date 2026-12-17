@@ -3,7 +3,10 @@
 RagLLM - Tests unitaires du retriever LangChain.
 """
 
+from datetime import datetime
+from functools import partial
 from unittest.mock import Mock
+from zoneinfo import ZoneInfo
 
 import faiss
 import numpy as np
@@ -12,10 +15,17 @@ import pytest
 from langchain_core.documents import Document
 
 from src.retriever import OpenAgendaRetriever
+from src.filters import extract_filters
 
 
 @pytest.fixture
-def retriever():
+def retriever(monkeypatch):
+
+    reference_date = datetime(2026, 12, 10, 12, 0, tzinfo=ZoneInfo("Europe/Paris"))
+    monkeypatch.setattr(
+        "src.retriever.extract_filters",
+        partial(extract_filters, now=reference_date)
+    )
 
     vectors = np.array(
         [
@@ -44,6 +54,14 @@ def retriever():
         ("4", 0, "Atelier de cuisine", "Reims")
     ]
 
+    departments_by_city = {
+        "Nancy": "Meurthe-et-Moselle",
+        "Metz": "Moselle",
+        "Reims": "Marne"
+    }
+
+    grouped_texts = {}
+
     for event_id, chunk_index, title, city in test_events:
 
         chunks.append({
@@ -55,9 +73,20 @@ def retriever():
                 "event_id": event_id,
                 "title": title,
                 "city": city,
-                "region": "Grand Est"
+                "region": "Grand Est",
+                "department": departments_by_city[city],
+                "start_date": "2027-01-15T18:00:00+00:00",
+                "end_date": "2027-01-15T20:00:00+00:00",
+                "status": "Programmé"
             }
         })
+
+        grouped_texts.setdefault(event_id, []).append(chunks[-1]["text"])
+
+    event_texts = {
+        event_id: "\n".join(parts)
+        for event_id, parts in grouped_texts.items()
+    }
 
     embeddings = Mock()
 
@@ -69,6 +98,9 @@ def retriever():
         index=index,
         chunks=chunks,
         embeddings=embeddings,
+        cities=list(departments_by_city),
+        departments=list(departments_by_city.values()),
+        event_texts=event_texts,
         k=3
     )
 
@@ -80,6 +112,7 @@ def test_retriever_returns_documents(retriever):
     )
 
     assert isinstance(results, list)
+    assert results
 
     assert all(
         isinstance(document, Document)
@@ -90,7 +123,7 @@ def test_retriever_returns_documents(retriever):
 def test_retriever_top_k(retriever):
 
     results = retriever.invoke(
-        "Concert a Nancy"
+        "Concert"
     )
 
     assert len(results) == 3
@@ -119,6 +152,7 @@ def test_retriever_unique_events(retriever):
     ]
 
     assert len(event_ids) == len(set(event_ids))
+    assert set(event_ids) == {"1", "2"}
 
 
 def test_retriever_best_chunk(retriever):
@@ -139,7 +173,7 @@ def test_retriever_scores_order(retriever):
     )
 
     scores = [
-        document.metadata["score"]
+        document.metadata["hybrid_score"]
         for document in results
     ]
 
@@ -174,7 +208,13 @@ def test_retriever_metadata(retriever):
         "region",
         "chunk_id",
         "chunk_index",
-        "score"
+        "score",
+        "lexical_score",
+        "hybrid_score",
+        "department",
+        "start_date",
+        "end_date",
+        "status"
     }
 
     for document in results:
@@ -238,4 +278,5 @@ def test_retriever_k_above_event_count(retriever):
         "Concert a Nancy"
     )
 
-    assert len(results) == 4
+    assert len(results) == 2
+    assert all(document.metadata["city"] == "Nancy" for document in results)

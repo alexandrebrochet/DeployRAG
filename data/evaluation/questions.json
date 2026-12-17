@@ -1,0 +1,471 @@
+[
+  {
+    "id": "Q001",
+    "category": "thematique",
+    "question": "Quel concert folk, blues et pop puis-je voir à Saint-Dizier en avril 2027 ?",
+    "reference_answer": "Tété se produit aux Fuseaux le 1er avril 2027.",
+    "expected_event_ids": [
+      "89806233"
+    ],
+    "expected_facts": [
+      "Tété",
+      "1er avril 2027",
+      "Les Fuseaux"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/tete-en-concert-a-saint-dizier"
+    ]
+  },
+  {
+    "id": "Q002",
+    "category": "thematique",
+    "question": "Je cherche un concert racontant l’histoire du jazz à Tinqueux en mars 2027.",
+    "reference_answer": "La petite histoire du jazz, concert illustré et narré, le 13 mars 2027 au Carré Blanc - Médiathèque.",
+    "expected_event_ids": [
+      "40295640"
+    ],
+    "expected_facts": [
+      "La petite histoire du jazz",
+      "13 mars 2027"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/la-petite-histoire-du-jazz"
+    ]
+  },
+  {
+    "id": "Q003",
+    "category": "thematique",
+    "question": "Quel spectacle de théâtre d’objets sans paroles est prévu à Wassy en janvier 2027 ?",
+    "reference_answer": "Bocca, le 10 janvier 2027 à La Forgerie.",
+    "expected_event_ids": [
+      "38047195"
+    ],
+    "expected_facts": [
+      "Bocca",
+      "10 janvier 2027",
+      "La Forgerie"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/bocca-theatre-dobjets"
+    ]
+  },
+  {
+    "id": "Q004",
+    "category": "thematique",
+    "question": "Quel atelier de photographie avec intelligence artificielle est prévu à Bar-le-Duc en janvier 2027 ?",
+    "reference_answer": "Un atelier de génération de photographie par IA est prévu le 17 janvier aux Archives départementales de la Meuse.",
+    "expected_event_ids": [
+      "49966725"
+    ],
+    "expected_facts": [
+      "17 janvier 2027",
+      "Archives départementales de la Meuse",
+      "intelligence artificielle"
+    ],
+    "source_urls": [
+      "https://openagenda.com/bicentenaire-photographie-fr/events/atelier-generer-une-photographie-grace-a-lintelligence-artificielle"
+    ]
+  },
+  {
+    "id": "Q005",
+    "category": "thematique",
+    "question": "Où voir Casse-Noisette au cinéma à Épinal en janvier 2027 ?",
+    "reference_answer": "Casse-Noisette (The Royal Ballet), le 10 janvier 2027 aux Cinés Palace.",
+    "expected_event_ids": [
+      "42096221"
+    ],
+    "expected_facts": [
+      "Casse-Noisette",
+      "10 janvier 2027",
+      "Cinés Palace"
+    ],
+    "source_urls": [
+      "https://openagenda.com/scare/events/casse-noisette-the-royal-ballet-7055934"
+    ]
+  },
+  {
+    "id": "Q006",
+    "category": "thematique",
+    "question": "Quelle exposition sur les affiches publicitaires de l’électricité puis-je visiter à Mulhouse en avril 2027 ?",
+    "reference_answer": "L’électricité s’affiche, au Musée Electropolis, jusqu’au 30 mai 2027.",
+    "expected_event_ids": [
+      "50400414"
+    ],
+    "expected_facts": [
+      "L’électricité s’affiche",
+      "Musée Electropolis",
+      "30 mai 2027"
+    ],
+    "source_urls": [
+      "https://openagenda.com/place-locale/events/exposition-temporaire-lelectricite-saffiche"
+    ]
+  },
+  {
+    "id": "Q007",
+    "category": "thematique",
+    "question": "Quel opéra de Bizet est proposé à Saint-Dizier en février 2027 ?",
+    "reference_answer": "Carmen, présenté par l’Opéra de Reims aux Fuseaux le 20 février 2027.",
+    "expected_event_ids": [
+      "46194668"
+    ],
+    "expected_facts": [
+      "Carmen",
+      "20 février 2027",
+      "Les Fuseaux"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/carmen-opera-de-reims"
+    ]
+  },
+  {
+    "id": "Q008",
+    "category": "thematique",
+    "question": "Quelle bourse aux disques est prévue à Tinqueux en avril 2027 ?",
+    "reference_answer": "La bourse aux disques du 10 avril 2027 au Carré Blanc - Médiathèque.",
+    "expected_event_ids": [
+      "18966564"
+    ],
+    "expected_facts": [
+      "10 avril 2027",
+      "Le Carré Blanc"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/bourse-aux-disques-6430129"
+    ]
+  },
+  {
+    "id": "Q009",
+    "category": "geographique",
+    "question": "Dans quelle commune a lieu la Rando-resto — Sedan du 10 janvier 2027 ?",
+    "reference_answer": "Elle a lieu à Tournavaux, au départ de la Petite boucle en vallée de Semoy.",
+    "expected_event_ids": [
+      "69792640"
+    ],
+    "expected_facts": [
+      "Tournavaux"
+    ],
+    "source_urls": [
+      "https://openagenda.com/randodate/events/rando-resto-sedan-2289085"
+    ]
+  },
+  {
+    "id": "Q010",
+    "category": "geographique",
+    "question": "Où se tient l’exposition Entre l’ombre et la lumière en janvier 2027 ?",
+    "reference_answer": "Au CRI des Lumières à Lunéville.",
+    "expected_event_ids": [
+      "13911526"
+    ],
+    "expected_facts": [
+      "Lunéville",
+      "CRI des Lumières"
+    ],
+    "source_urls": [
+      "https://openagenda.com/bicentenaire-photographie-fr/events/entre-lombre-et-la-lumiere-dialogue-entre-passe-et-futur"
+    ]
+  },
+  {
+    "id": "Q011",
+    "category": "geographique",
+    "question": "Dans quelle commune est organisé Histoires et découvertes sensorielles en janvier 2027 ?",
+    "reference_answer": "À Bioncourt, au périscolaire.",
+    "expected_event_ids": [
+      "55386839"
+    ],
+    "expected_facts": [
+      "Bioncourt",
+      "Périscolaire"
+    ],
+    "source_urls": [
+      "https://openagenda.com/bien-grandir-dans-le-saulnois/events/histoires-et-decouvertes-sensorielles"
+    ]
+  },
+  {
+    "id": "Q012",
+    "category": "geographique",
+    "question": "Où voir l’exposition De Gaulle en briques en avril 2027 ?",
+    "reference_answer": "Au Mémorial Charles de Gaulle à Colombey-les-Deux-Églises.",
+    "expected_event_ids": [
+      "27005076"
+    ],
+    "expected_facts": [
+      "Colombey-les-Deux-Églises",
+      "Mémorial Charles de Gaulle"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/exposition-de-gaulle-en-briques"
+    ]
+  },
+  {
+    "id": "Q013",
+    "category": "geographique",
+    "question": "Dans quelle ville se déroule la conférence sur Emmanuel Héré et Richard Mique en janvier 2027 ?",
+    "reference_answer": "À Bar-le-Duc, dans la salle des fêtes du parc de l’Hôtel de Ville.",
+    "expected_event_ids": [
+      "31409875"
+    ],
+    "expected_facts": [
+      "Bar-le-Duc"
+    ],
+    "source_urls": [
+      "https://openagenda.com/musee-barrois-266/events/emmanuel-here-et-richard-mique-metteurs-en-scene-des-reves-architecturaux-de-stanislas-en-lorraine"
+    ]
+  },
+  {
+    "id": "Q014",
+    "category": "temporelle",
+    "question": "À quelle date en décembre 2026 est joué Nuit d’ivresse à Strasbourg ?",
+    "reference_answer": "Le 29 décembre 2026.",
+    "expected_event_ids": [
+      "46576758"
+    ],
+    "expected_facts": [
+      "29 décembre 2026"
+    ],
+    "source_urls": [
+      "https://openagenda.com/clb-production/events/nuit-divresse-744459"
+    ]
+  },
+  {
+    "id": "Q015",
+    "category": "temporelle",
+    "question": "Quand a eu lieu la visite guidée de l’abbatiale Notre-Dame de Mouzon en septembre 2026 ?",
+    "reference_answer": "Le 19 septembre 2026.",
+    "expected_event_ids": [
+      "60103845"
+    ],
+    "expected_facts": [
+      "19 septembre 2026"
+    ],
+    "source_urls": [
+      "https://openagenda.com/jep-2026-grand-est/events/visites-guidees-de-labbatiale-notre-dame-de-mouzon"
+    ]
+  },
+  {
+    "id": "Q016",
+    "category": "temporelle",
+    "question": "Quand a eu lieu l’atelier Comment bien entretenir son vélo à Reims en mai 2026 ?",
+    "reference_answer": "Le 13 mai 2026.",
+    "expected_event_ids": [
+      "24145424"
+    ],
+    "expected_facts": [
+      "13 mai 2026"
+    ],
+    "source_urls": [
+      "https://openagenda.com/tourisme-en-champagne/events/ateliers-comment-bien-entretenir-son-velo"
+    ]
+  },
+  {
+    "id": "Q017",
+    "category": "temporelle",
+    "question": "Jusqu’à quelle date se poursuit NEO-ANALOG à Strasbourg en janvier 2027 ?",
+    "reference_answer": "Jusqu’au 9 janvier 2027.",
+    "expected_event_ids": [
+      "5194914"
+    ],
+    "expected_facts": [
+      "9 janvier 2027"
+    ],
+    "source_urls": [
+      "https://openagenda.com/bicentenaire-photographie-fr/events/neo-analog-une-exposition-collective"
+    ]
+  },
+  {
+    "id": "Q018",
+    "category": "temporelle",
+    "question": "À quelle date a lieu la randonnée Boucle de Bel Air à Trigny en décembre 2026 ?",
+    "reference_answer": "Le 20 décembre 2026.",
+    "expected_event_ids": [
+      "72236326"
+    ],
+    "expected_facts": [
+      "20 décembre 2026"
+    ],
+    "source_urls": [
+      "https://openagenda.com/randodate/events/rando-de-groupe-boucle-de-bel-air"
+    ]
+  },
+  {
+    "id": "Q019",
+    "category": "pratique",
+    "question": "Quel est le plein tarif du concert de Tété à Saint-Dizier en avril 2027 ?",
+    "reference_answer": "Le plein tarif est de 19 €.",
+    "expected_event_ids": [
+      "89806233"
+    ],
+    "expected_facts": [
+      "19 €"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/tete-en-concert-a-saint-dizier"
+    ]
+  },
+  {
+    "id": "Q020",
+    "category": "pratique",
+    "question": "Faut-il réserver pour La petite histoire du jazz à Tinqueux en mars 2027 et est-ce payant ?",
+    "reference_answer": "Le concert est gratuit, sur inscription.",
+    "expected_event_ids": [
+      "40295640"
+    ],
+    "expected_facts": [
+      "gratuit",
+      "inscription"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/la-petite-histoire-du-jazz"
+    ]
+  },
+  {
+    "id": "Q021",
+    "category": "pratique",
+    "question": "Quels sont les tarifs du spectacle Bocca à Wassy en janvier 2027 ?",
+    "reference_answer": "2 € jusqu’à 12 ans et 5 € pour les adultes.",
+    "expected_event_ids": [
+      "38047195"
+    ],
+    "expected_facts": [
+      "2 €",
+      "12 ans",
+      "5 €"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/bocca-theatre-dobjets"
+    ]
+  },
+  {
+    "id": "Q022",
+    "category": "pratique",
+    "question": "Quels sont les jours et horaires d’ouverture de NEO-ANALOG à Strasbourg en janvier 2027 ?",
+    "reference_answer": "Du mercredi au samedi de 14 h à 18 h 30, jusqu’au 9 janvier 2027.",
+    "expected_event_ids": [
+      "5194914"
+    ],
+    "expected_facts": [
+      "mercredi",
+      "samedi",
+      "14 h",
+      "18 h 30"
+    ],
+    "source_urls": [
+      "https://openagenda.com/bicentenaire-photographie-fr/events/neo-analog-une-exposition-collective"
+    ]
+  },
+  {
+    "id": "Q023",
+    "category": "multicritere",
+    "question": "Je cherche un atelier gratuit sur inscription autour des paysages naturels à Saint-Dizier en janvier 2027.",
+    "reference_answer": "L’atelier du Mercredi : paysages naturels, le 13 janvier 2027 au musée de Saint-Dizier, gratuit sur inscription.",
+    "expected_event_ids": [
+      "10446036"
+    ],
+    "expected_facts": [
+      "13 janvier 2027",
+      "gratuit",
+      "inscription"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/atelier-du-mercredi-paysages-naturels-3277058"
+    ]
+  },
+  {
+    "id": "Q024",
+    "category": "multicritere",
+    "question": "Quelle randonnée facile de moins de 10 km est prévue à La Neuveville-devant-Lépanges en décembre 2026 ?",
+    "reference_answer": "La randonnée Mont Saint-Jean et ruines du château de Saint-Jean, le 20 décembre, 9,8 km, niveau facile.",
+    "expected_event_ids": [
+      "72249568"
+    ],
+    "expected_facts": [
+      "20 décembre 2026",
+      "9,8 km",
+      "facile"
+    ],
+    "source_urls": [
+      "https://openagenda.com/randodate/events/rando-de-groupe-mont-saint-jean-et-ruines-du-chateau-de-saint-jean"
+    ]
+  },
+  {
+    "id": "Q025",
+    "category": "multicritere",
+    "question": "Je cherche des lectures avec bricolage à Bar-le-Duc le 19 décembre 2026, sur réservation et en entrée libre.",
+    "reference_answer": "Contes & Patouilles à la médiathèque Jean Jeukens, entrée libre sur réservation.",
+    "expected_event_ids": [
+      "80192516"
+    ],
+    "expected_facts": [
+      "Contes & Patouilles",
+      "Médiathèque Jean Jeukens",
+      "réservation"
+    ],
+    "source_urls": [
+      "https://openagenda.com/bar-le-duc/events/contes-and-patouilles-1947337"
+    ]
+  },
+  {
+    "id": "Q026",
+    "category": "multicritere",
+    "question": "Quel spectacle humoristique d’Anne Roumanoff à Saint-Dizier en janvier 2027 coûte moins de 40 euros ?",
+    "reference_answer": "L’expérience de la vie, le 24 janvier 2027 aux Fuseaux, à 34 € ou 36 € selon la catégorie.",
+    "expected_event_ids": [
+      "6849344"
+    ],
+    "expected_facts": [
+      "24 janvier 2027",
+      "34 €",
+      "36 €"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/anne-roumanoff-lexperience-de-la-vie-6159094"
+    ]
+  },
+  {
+    "id": "Q027",
+    "category": "negatif",
+    "question": "Quels concerts sont prévus à Marseille en janvier 2027 ?",
+    "reference_answer": "Marseille est hors du périmètre Grand Est couvert par le chatbot.",
+    "expected_event_ids": [],
+    "expected_facts": [
+      "hors périmètre",
+      "Grand Est"
+    ],
+    "source_urls": []
+  },
+  {
+    "id": "Q028",
+    "category": "negatif",
+    "question": "Quelle est la capitale du Japon ?",
+    "reference_answer": "Cette question est hors du périmètre des événements du Grand Est.",
+    "expected_event_ids": [],
+    "expected_facts": [
+      "hors périmètre"
+    ],
+    "source_urls": []
+  },
+  {
+    "id": "Q029",
+    "category": "negatif",
+    "question": "Puis-je encore participer à la visite du tribunal administratif de Strasbourg du 19 septembre 2026 ?",
+    "reference_answer": "Non, cette date est passée au 17 décembre 2026 et l’événement est indiqué comme annulé dans les données.",
+    "expected_event_ids": [],
+    "expected_facts": [
+      "date passée"
+    ],
+    "source_urls": [
+      "https://openagenda.com/culture/events/visite-du-tribunal-administratif-de-strasbourg-villa-adler-682672"
+    ]
+  },
+  {
+    "id": "Q030",
+    "category": "negatif",
+    "question": "Peux-tu garantir qu’il n’existe aucun concert dans le Grand Est en janvier 2027 ?",
+    "reference_answer": "Non, les données disponibles ne permettent pas de garantir une absence exhaustive de concerts dans la région.",
+    "expected_event_ids": [],
+    "expected_facts": [
+      "absence de garantie",
+      "données disponibles"
+    ],
+    "source_urls": []
+  }
+]

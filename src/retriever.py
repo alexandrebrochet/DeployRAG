@@ -1,6 +1,12 @@
 
 """
-RagLLM - Retriever LangChain pour FAISS.
+RagLLM - Retriever LangChain pour Open Agenda.
+
+Recherche hybride associant :
+- similarite semantique FAISS ;
+- filtrage geographique et temporel ;
+- reclassement lexical ;
+- deduplication des evenements.
 """
 
 import json
@@ -19,10 +25,23 @@ from langchain_core.documents import Document
 from langchain_core.retrievers import BaseRetriever
 from langchain_huggingface import HuggingFaceEmbeddings
 
+from src.filters import (
+    extract_filters,
+    matches_filters
+)
+
+from src.lexical import (
+    extract_keywords,
+    lexical_score,
+    hybrid_score,
+    LEXICAL_WEIGHT
+)
+
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
 
 load_dotenv(ROOT_DIR / ".env")
+
 
 MODEL_NAME = os.getenv(
     "EMBEDDING_MODEL",
@@ -45,11 +64,26 @@ INDEX_DIR = ROOT_DIR / os.getenv(
 
 
 class OpenAgendaRetriever(BaseRetriever):
+    """
+    Retriever hybride utilisant FAISS et les
+    metadonnees des evenements Open Agenda.
+    """
 
     index: Any
+
     chunks: list[dict]
+
     embeddings: Any
+
+    cities: list[str]
+
+    departments: list[str]
+
+    event_texts: dict[str, str]
+
     k: int = 5
+
+    lexical_weight: float = LEXICAL_WEIGHT
 
     model_config = ConfigDict(
         arbitrary_types_allowed=True
@@ -68,7 +102,25 @@ class OpenAgendaRetriever(BaseRetriever):
         if self.k <= 0:
             return []
 
-        # Vectorisation de la question
+        if self.index.ntotal == 0:
+            return []
+
+        # 1. Extraction des filtres
+
+        filters = extract_filters(
+            query,
+            self.cities,
+            self.departments
+        )
+
+        # 2. Extraction des mots-cles
+
+        keywords = extract_keywords(
+            query,
+            filters
+        )
+
+        # 3. Vectorisation de la question
 
         query_vector = np.asarray(
             [
@@ -79,20 +131,18 @@ class OpenAgendaRetriever(BaseRetriever):
             dtype=np.float32
         )
 
-        # Recherche de candidats dans FAISS
-
-        candidate_count = min(
-            self.k * 8,
-            self.index.ntotal
-        )
+        # 4. Recherche semantique FAISS
 
         scores, positions = self.index.search(
             query_vector,
-            candidate_count
+            self.index.ntotal
         )
 
-        documents = []
+        candidates = []
+
         seen_events = set()
+
+        # 5. Filtrage des evenements
 
         for score, position in zip(
             scores[0],
@@ -106,35 +156,84 @@ class OpenAgendaRetriever(BaseRetriever):
 
             event_id = chunk["event_id"]
 
-            # Eviter plusieurs resultats
-            # provenant du meme evenement
-
             if event_id in seen_events:
+                continue
+
+            metadata = chunk["metadata"]
+
+            if not matches_filters(
+                metadata,
+                filters
+            ):
                 continue
 
             seen_events.add(event_id)
 
-            metadata = {
+            # 6. Calcul du score lexical
+
+            keyword_score = lexical_score(
+                self.event_texts[event_id],
+                keywords
+            )
+
+            semantic_score = float(score)
+
+            # 7. Calcul du score hybride
+
+            ranking_score = hybrid_score(
+                semantic_score,
+                keyword_score,
+                self.lexical_weight
+            )
+
+            candidates.append({
+                "chunk": chunk,
+                "semantic_score": semantic_score,
+                "lexical_score": keyword_score,
+                "hybrid_score": ranking_score
+            })
+
+        # 8. Reclassement des evenements
+
+        candidates.sort(
+            key=lambda item: item["hybrid_score"],
+            reverse=True
+        )
+
+        # 9. Construction des documents LangChain
+
+        documents = []
+
+        for candidate in candidates[:self.k]:
+
+            chunk = candidate["chunk"]
+
+            document_metadata = {
                 **chunk["metadata"],
                 "chunk_id": chunk["chunk_id"],
                 "chunk_index": chunk["chunk_index"],
-                "score": float(score)
+                "score": candidate["semantic_score"],
+                "lexical_score": candidate["lexical_score"],
+                "hybrid_score": candidate["hybrid_score"]
             }
 
             document = Document(
                 page_content=chunk["text"],
-                metadata=metadata
+                metadata=document_metadata
             )
 
             documents.append(document)
 
-            if len(documents) >= self.k:
-                break
-
         return documents
 
 
-def create_retriever(k: int = TOP_K):
+def create_retriever(
+    k: int = TOP_K
+) -> OpenAgendaRetriever:
+    """
+    Charge l'index FAISS, les metadonnees
+    et le modele d'embeddings.
+    """
 
     index = faiss.read_index(
         str(INDEX_DIR / "index.faiss")
@@ -148,9 +247,46 @@ def create_retriever(k: int = TOP_K):
         chunks = json.load(file)
 
     if index.ntotal != len(chunks):
+
         raise ValueError(
             "Correspondance index / metadonnees invalide."
         )
+
+    # Extraction des villes
+
+    cities = sorted({
+        chunk["metadata"]["city"]
+        for chunk in chunks
+        if chunk["metadata"].get("city")
+    })
+
+    # Extraction des departements
+
+    departments = sorted({
+        chunk["metadata"]["department"]
+        for chunk in chunks
+        if chunk["metadata"].get("department")
+    })
+
+    # Regroupement des textes par evenement
+
+    grouped_texts = {}
+
+    for chunk in chunks:
+
+        event_id = chunk["event_id"]
+
+        grouped_texts.setdefault(
+            event_id,
+            []
+        ).append(chunk["text"])
+
+    event_texts = {
+        event_id: "\n".join(parts)
+        for event_id, parts in grouped_texts.items()
+    }
+
+    # Chargement du modele d'embeddings
 
     embeddings = HuggingFaceEmbeddings(
         model_name=MODEL_NAME,
@@ -166,5 +302,8 @@ def create_retriever(k: int = TOP_K):
         index=index,
         chunks=chunks,
         embeddings=embeddings,
+        cities=cities,
+        departments=departments,
+        event_texts=event_texts,
         k=k
     )

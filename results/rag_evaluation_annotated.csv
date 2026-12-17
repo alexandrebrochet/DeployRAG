@@ -1,0 +1,210 @@
+﻿id;category;question;reference_answer;answer;expected_facts;semantic_similarity;hit_at_5;response_seconds;human_rating;human_comment
+Q001;thematique;Quel concert folk, blues et pop puis-je voir à Saint-Dizier en avril 2027 ?;Tété se produit aux Fuseaux le 1er avril 2027.;"Voici un concert correspondant à votre recherche :
+
+**Tété en concert à Saint-Dizier**
+- **Date** : 1er avril 2027
+- **Horaires** : 20h30 à 22h00
+- **Lieu** : Les Fuseaux, Saint-Dizier (11 avenue Raoul Laurent, 52100)
+- **Description** : Tété retrouve la scène avec ses chansons nourries de folk, de blues et de pop, portées par sa voix et sa guitare. Ce concert réunit nouvelles chansons et titres marquants de son parcours.
+- **Conditions d'accès** :
+  - Plein tarif : 19 €
+  - Tarif réduit 1 : 17 €
+  - Tarif réduit 2 : 9 €
+- **Lien** : [Open Agenda](https://openagenda.com/culture/events/tete-en-concert-a-saint-dizier)";['Tété', '1er avril 2027', 'Les Fuseaux'];0.85531271013415;1;2.2279722999955993;correct;Reponse conforme aux informations principales attendues.
+Q002;thematique;Je cherche un concert racontant l’histoire du jazz à Tinqueux en mars 2027.;La petite histoire du jazz, concert illustré et narré, le 13 mars 2027 au Carré Blanc - Médiathèque.;"Voici un événement qui correspond à votre recherche :
+
+**La petite histoire du jazz**
+- **Date et horaires** : Samedi 13 mars 2027 à 15h (durée : 1h)
+- **Lieu** : Le Carré Blanc - Médiathèque, Tinqueux
+- **Description** : Un concert illustré et narré qui retrace la naissance du jazz à travers des rencontres musicales et des illustrations, avec des références à Ella Fitzgerald, Louis Armstrong et Django Reinhardt.
+- **Conditions d'accès** : Gratuit, sur inscription
+- **Lien** : [Source Open Agenda](https://openagenda.com/culture/events/la-petite-histoire-du-jazz)";['La petite histoire du jazz', '13 mars 2027'];0.9086529833016471;1;1.697026800000458;correct;Reponse conforme aux informations principales attendues.
+Q003;thematique;Quel spectacle de théâtre d’objets sans paroles est prévu à Wassy en janvier 2027 ?;Bocca, le 10 janvier 2027 à La Forgerie.;"Voici un spectacle de théâtre d'objets sans paroles prévu à Wassy en janvier 2027 :
+
+**Bocca – Théâtre d’objets**
+- **Date** : 10 janvier 2027
+- **Horaires** : 17h00 à 17h55
+- **Lieu** : La Forgerie, Wassy (23 place Marie Stuart, 52130 Wassy)
+- **Description** : Deux bouches prennent vie dans un spectacle sans paroles où objets, sons et gestes composent une histoire burlesque. Durée : 55 minutes.
+- **Conditions d'accès** :
+  - Jusqu’à 12 ans : 2 €
+  - Adultes : 5 €
+- **Source** : [Open Agenda](https://openagenda.com/culture/events/bocca-theatre-dobjets)";['Bocca', '10 janvier 2027', 'La Forgerie'];0.858899627359901;1;1.6626429000025382;correct;Reponse conforme aux informations principales attendues.
+Q004;thematique;Quel atelier de photographie avec intelligence artificielle est prévu à Bar-le-Duc en janvier 2027 ?;Un atelier de génération de photographie par IA est prévu le 17 janvier aux Archives départementales de la Meuse.;"Voici l'atelier de photographie avec intelligence artificielle prévu à Bar-le-Duc en janvier 2027 :
+
+**Atelier Générer une photographie grâce à l'intelligence artificielle**
+- **Date et horaires** : 17 janvier 2027, de 16h30 à 17h00
+- **Lieu** : Archives départementales de la Meuse, 26 rue d'Aulnois, 55012 Bar-le-Duc
+- **Description** : Atelier de pratique autour de la rédaction de *prompts* pour générer une image photographique 100 % IA.
+- **Conditions d'accès** : Non précisées (à vérifier auprès de l'organisateur).
+- **Lien** : [Plus d'informations](https://openagenda.com/bicentenaire-photographie-fr/events/atelier-generer-une-photographie-grace-a-lintelligence-artificielle)";['17 janvier 2027', 'Archives départementales de la Meuse', 'intelligence artificielle'];0.8643587425979803;1;1.7043783999979496;correct;Reponse conforme aux informations principales attendues.
+Q005;thematique;Où voir Casse-Noisette au cinéma à Épinal en janvier 2027 ?;Casse-Noisette (The Royal Ballet), le 10 janvier 2027 aux Cinés Palace.;"Voici l'événement correspondant à votre recherche :
+
+**Casse-Noisette (The Royal Ballet)**
+- **Date et horaires** : 10 janvier 2027 à 14h00 (durée : 2h20)
+- **Lieu** : Cinés Palace, 50 rue Saint-Michel, Épinal (Vosges)
+- **Description** : L'opéra au cinéma - Lors d'une fête de Noël au coin du feu, la jeune Clara rencontre le mystérieux magicien Drosselmeyer, qui lui offre une figurine de casse-noisette. Après le départ des invités, ...
+- **Conditions d'accès** :
+  - Tarif standard : 13€
+  - Tarif réduit (adhérents BAF et moins de 16 ans) : 13€ (achat uniquement en caisse)
+- **Lien** : [Open Agenda](https://openagenda.com/scare/events/casse-noisette-the-royal-ballet-7055934)";['Casse-Noisette', '10 janvier 2027', 'Cinés Palace'];0.8798713658249002;1;1.7499401999957627;correct;Reponse conforme aux informations principales attendues.
+Q006;thematique;Quelle exposition sur les affiches publicitaires de l’électricité puis-je visiter à Mulhouse en avril 2027 ?;L’électricité s’affiche, au Musée Electropolis, jusqu’au 30 mai 2027.;"Voici un événement qui correspond à votre demande :
+
+**Exposition temporaire : L'électricité s'affiche**
+- **Période** : Du 25 juin 2026 au 30 mai 2027
+- **Horaires** : 10h00 à 18h00
+- **Lieu** : Musée Electropolis, 55 rue du Pâturage, 68200 Mulhouse
+- **Description** : 150 ans de créations graphiques et de design publicitaires dédiés à l’électricité.
+- **Conditions d'accès** :
+  - Adulte : 11 €
+  - Enfant (4 à 17 ans) : 6 €
+  - Enfant (-4 ans) : Gratuit
+  - Étudiant, personne handicapée, demandeur d'emploi, enseignant, comité d'entreprise : 9 €
+  - Famille (2 adultes et 2 enfants de 4 à 17 ans) : 28 €
+  - Pass Musées : Gratuit
+- **Lien** : [Exposition temporaire : L'électricité s'affiche](https://openagenda.com/place-locale/events/exposition-temporaire-lelectricite-saffiche)
+
+*Aucune autre exposition sur les affiches publicitaires de l’électricité n’est disponible à Mulhouse en avril 2027 dans les documents consultés.*";['L’électricité s’affiche', 'Musée Electropolis', '30 mai 2027'];0.893611715053785;1;2.1104462000075728;correct;Reponse conforme aux informations principales attendues.
+Q007;thematique;Quel opéra de Bizet est proposé à Saint-Dizier en février 2027 ?;Carmen, présenté par l’Opéra de Reims aux Fuseaux le 20 février 2027.;"Voici l'opéra de Bizet proposé à Saint-Dizier en février 2027 :
+
+**Carmen – Opéra de Reims**
+- **Date** : 20 février 2027 à 20h30
+- **Lieu** : Les Fuseaux, Saint-Dizier (11 avenue Raoul Laurent, 52100)
+- **Description** : Une nouvelle production centrée sur la liberté et le tumulte intérieur de Carmen, mise en scène par Chloé Ducray et dirigée musicalement par Adrien Ramon.
+- **Durée** : 2h30 avec entracte
+- **Tarifs** :
+  - Plein : 27 €
+  - Réduit 1 : 25 €
+  - Réduit 2 : 13 €
+- **Lien** : [Open Agenda](https://openagenda.com/culture/events/carmen-opera-de-reims)";['Carmen', '20 février 2027', 'Les Fuseaux'];0.9087116265858705;1;1.6975281000050018;correct;Reponse conforme aux informations principales attendues.
+Q008;thematique;Quelle bourse aux disques est prévue à Tinqueux en avril 2027 ?;La bourse aux disques du 10 avril 2027 au Carré Blanc - Médiathèque.;"Voici l'événement correspondant à votre recherche :
+
+**Bourse aux disques**
+- **Date** : Samedi 10 avril 2027
+- **Horaires** : 10h00 à 17h00
+- **Lieu** : Le Carré Blanc - Médiathèque, Rue de la Croix Cordier, 51430 Tinqueux
+- **Description** : En lien avec l'exposition *Des musiques et des mots*, cette bourse aux disques propose une grande variété de vinyles et de disques à chiner.
+- **Conditions d'accès** : Entrée libre
+- **Source** : [Open Agenda](https://openagenda.com/culture/events/bourse-aux-disques-6430129)";['10 avril 2027', 'Le Carré Blanc'];0.8980096488533708;1;1.6731032999960007;correct;Reponse conforme aux informations principales attendues.
+Q009;geographique;Dans quelle commune a lieu la Rando-resto — Sedan du 10 janvier 2027 ?;Elle a lieu à Tournavaux, au départ de la Petite boucle en vallée de Semoy.;"Aucun événement correspondant à une **""Rando-resto — Sedan""** n'est référencé dans les documents disponibles pour le **10 janvier 2027** ou à une autre date dans le Grand Est.
+
+Si vous souhaitez élargir votre recherche à d'autres types d'événements sportifs ou associatifs à Sedan ou dans les Ardennes, je peux vous aider à explorer d'autres options. Dites-moi !";['Tournavaux'];0.788962384784215;0;1.4182137999887345;incorrect;La commune attendue, Tournavaux, n'est pas identifiee. Le filtre geographique strict est une cause probable.
+Q010;geographique;Où se tient l’exposition Entre l’ombre et la lumière en janvier 2027 ?;Au CRI des Lumières à Lunéville.;"L’exposition **""Entre l’ombre et la lumière / Dialogue entre passé et futur""** se tient à **Lunéville**, au **CRI des Lumières** (Place de la 2ème Division de Cavalerie, 54300 Lunéville).
+
+Elle est programmée du **14 janvier 2027 (14h) au 14 février 2027 (18h)**.
+
+Pour plus d’informations : [Lien vers l’événement](https://openagenda.com/bicentenaire-photographie-fr/events/entre-lombre-et-la-lumiere-dialogue-entre-passe-et-futur).";['Lunéville', 'CRI des Lumières'];0.8601272647087773;1;1.5517689999978757;correct;Reponse conforme aux informations principales attendues.
+Q011;geographique;Dans quelle commune est organisé Histoires et découvertes sensorielles en janvier 2027 ?;À Bioncourt, au périscolaire.;"En janvier 2027, l'événement **""Histoires et découvertes sensorielles""** est organisé dans deux communes du Grand Est :
+
+- **Bioncourt** (le 12 janvier 2027)
+- **Vic-sur-Seille** (le 21 janvier 2027)";['Bioncourt', 'Périscolaire'];0.8334226027708881;1;1.0652977999998257;correct;Reponse conforme aux informations principales attendues.
+Q012;geographique;Où voir l’exposition De Gaulle en briques en avril 2027 ?;Au Mémorial Charles de Gaulle à Colombey-les-Deux-Églises.;"Voici l'événement correspondant à votre demande :
+
+**Exposition « De Gaulle en briques »**
+- **Période** : Du 19 septembre 2026 au 31 mai 2027
+- **Ville et lieu** : Colombey-les-Deux-Églises, Mémorial Charles de Gaulle
+- **Description** : Exposition temporaire inédite proposée par le Conseil départemental de la Haute-Marne.
+- **Conditions d'accès** : Entrée à partir de 4€, sans réservation.
+- **Lien** : [Exposition « De Gaulle en briques »](https://openagenda.com/culture/events/exposition-de-gaulle-en-briques)";['Colombey-les-Deux-Églises', 'Mémorial Charles de Gaulle'];0.8598203244190236;1;1.4491313000035007;correct;Reponse conforme aux informations principales attendues.
+Q013;geographique;Dans quelle ville se déroule la conférence sur Emmanuel Héré et Richard Mique en janvier 2027 ?;À Bar-le-Duc, dans la salle des fêtes du parc de l’Hôtel de Ville.;"Aucun événement correspondant à une conférence sur **Emmanuel Héré et Richard Mique** en **janvier 2027** n'est disponible dans les documents consultés pour le Grand Est.
+
+Si vous souhaitez élargir votre recherche à d'autres périodes ou thèmes, je peux vous aider à explorer d'autres options.";['Bar-le-Duc'];0.8144246750334979;0;1.1771709000022383;incorrect;La conference attendue a Bar-le-Duc n'a pas ete retrouvee.
+Q014;temporelle;À quelle date en décembre 2026 est joué Nuit d’ivresse à Strasbourg ?;Le 29 décembre 2026.;"**Nuit d’ivresse** à Strasbourg est joué le **29 décembre 2026** à 20h30.
+
+Lieu : Le Münsterhof - Salle Amadeus, 9 rue des Juifs, Strasbourg.
+
+Plus d’informations : [Open Agenda](https://openagenda.com/clb-production/events/nuit-divresse-744459)";['29 décembre 2026'];0.8422866308056429;1;1.100547900001402;correct;Reponse conforme aux informations principales attendues.
+Q015;temporelle;Quand a eu lieu la visite guidée de l’abbatiale Notre-Dame de Mouzon en septembre 2026 ?;Le 19 septembre 2026.;La visite guidée de l’abbatiale Notre-Dame de Mouzon a eu lieu le **samedi 19 septembre 2026**, de **14h00 à 17h00**.;['19 septembre 2026'];0.8604051719619946;1;0.8885300999972969;correct;Reponse conforme aux informations principales attendues.
+Q016;temporelle;Quand a eu lieu l’atelier Comment bien entretenir son vélo à Reims en mai 2026 ?;Le 13 mai 2026.;"L'atelier **""Comment bien entretenir son vélo""** à Reims a eu lieu le **13 mai 2026** (et non en mai 2026 de manière générale).
+
+Deux séances étaient proposées :
+- **18h00 à 18h45**
+- **19h00 à 19h45**
+
+*Source : [Open Agenda - Ateliers ""Comment bien entretenir son vélo""](https://openagenda.com/tourisme-en-champagne/events/ateliers-comment-bien-entretenir-son-velo)*";['13 mai 2026'];0.8454334495120801;1;1.3849246000027051;correct;Reponse conforme aux informations principales attendues.
+Q017;temporelle;Jusqu’à quelle date se poursuit NEO-ANALOG à Strasbourg en janvier 2027 ?;Jusqu’au 9 janvier 2027.;L'exposition **NEO-ANALOG** à Strasbourg se poursuit jusqu'au **9 janvier 2027** (inclus).;['9 janvier 2027'];0.9057259869799843;1;1.1752716999908444;correct;Reponse conforme aux informations principales attendues.
+Q018;temporelle;À quelle date a lieu la randonnée Boucle de Bel Air à Trigny en décembre 2026 ?;Le 20 décembre 2026.;La randonnée **Boucle de Bel Air** à Trigny en décembre 2026 a lieu le **dimanche 20 décembre 2026**.;['20 décembre 2026'];0.8751209796078189;1;0.776234699995257;correct;Reponse conforme aux informations principales attendues.
+Q019;pratique;Quel est le plein tarif du concert de Tété à Saint-Dizier en avril 2027 ?;Le plein tarif est de 19 €.;Le plein tarif du concert de Tété à Saint-Dizier le **1er avril 2027** est de **19 €**.;['19 €'];0.869409652834447;1;0.753892699998687;correct;Reponse conforme aux informations principales attendues.
+Q020;pratique;Faut-il réserver pour La petite histoire du jazz à Tinqueux en mars 2027 et est-ce payant ?;Le concert est gratuit, sur inscription.;"Pour l'événement **""La petite histoire du jazz""** à Tinqueux en mars 2027, voici les informations concernant la réservation et le tarif :
+
+- **Réservation** : Oui, il faut **réserver** (gratuit, mais inscription obligatoire).
+- **Tarif** : **Gratuit**.
+
+*Source : [Open Agenda](https://openagenda.com/culture/events/la-petite-histoire-du-jazz)*";['gratuit', 'inscription'];0.830050765903089;1;1.2728266000049189;correct;Reponse conforme aux informations principales attendues.
+Q021;pratique;Quels sont les tarifs du spectacle Bocca à Wassy en janvier 2027 ?;2 € jusqu’à 12 ans et 5 € pour les adultes.;"Voici les tarifs pour le spectacle **Bocca – Théâtre d’objets** à Wassy en janvier 2027 :
+
+- **Jusqu’à 12 ans** : 2 €
+- **Adultes** : 5 €
+
+*Source : [Open Agenda](https://openagenda.com/culture/events/bocca-theatre-dobjets)*";['2 €', '12 ans', '5 €'];0.8822517124237821;1;1.117243700005929;correct;Reponse conforme aux informations principales attendues.
+Q022;pratique;Quels sont les jours et horaires d’ouverture de NEO-ANALOG à Strasbourg en janvier 2027 ?;Du mercredi au samedi de 14 h à 18 h 30, jusqu’au 9 janvier 2027.;"Voici les informations concernant les jours et horaires d’ouverture de l’exposition **NEO-ANALOG** à Strasbourg en janvier 2027 :
+
+- **Jours d’ouverture** : Mercredi, jeudi, vendredi et samedi.
+- **Horaires** : De 14h à 18h30.
+
+L’exposition est programmée jusqu’au **9 janvier 2027**.";['mercredi', 'samedi', '14 h', '18 h 30'];0.9085349086401463;1;1.266195299991523;correct;Reponse conforme aux informations principales attendues.
+Q023;multicritere;Je cherche un atelier gratuit sur inscription autour des paysages naturels à Saint-Dizier en janvier 2027.;L’atelier du Mercredi : paysages naturels, le 13 janvier 2027 au musée de Saint-Dizier, gratuit sur inscription.;"Voici un événement qui correspond à votre recherche :
+
+**Atelier du Mercredi : paysages naturels**
+- **Date** : Mercredi 13 janvier 2027
+- **Horaires** : 13h45 à 15h00
+- **Lieu** : Musée de Saint-Dizier, 17 rue de la Victoire, 52100 Saint-Dizier
+- **Description** : Utilisez des matériaux naturels pour recréer un paysage en s’inspirant des photographies de Christine Denis-Huot visibles dans l’exposition temporaire « Savane africaine : beauté en péril ».
+- **Conditions d'accès** : Gratuit, sur inscription.
+- **Lien** : [Source Open Agenda](https://openagenda.com/culture/events/atelier-du-mercredi-paysages-naturels-3277058)";['13 janvier 2027', 'gratuit', 'inscription'];0.9113343894492609;1;2.4447738000017125;correct;Reponse conforme aux informations principales attendues.
+Q024;multicritere;Quelle randonnée facile de moins de 10 km est prévue à La Neuveville-devant-Lépanges en décembre 2026 ?;La randonnée Mont Saint-Jean et ruines du château de Saint-Jean, le 20 décembre, 9,8 km, niveau facile.;"Voici une randonnée facile correspondant à vos critères :
+
+**Rando de groupe — Mont Saint-Jean et ruines du château de Saint-Jean**
+- **Date** : Dimanche 20 décembre 2026
+- **Horaires** : 09:30 à 12:54
+- **Lieu** : Départ du parcours « Mont Saint-Jean et ruines du château de Saint-Jean », La Neuveville-devant-Lépanges (Vosges)
+- **Description** : Randonnée en petit groupe entre célibataires (20 personnes max), 9,8 km, 224 m de dénivelé positif, niveau facile. Inscription gratuite sur RandoDate.
+- **Conditions d'accès** : Inscription obligatoire via [RandoDate](https://www.randodate.fr/sortie/rando-de-groupe-mont-saint-jean-et-ruines-du-chateau-de-saint-jean-1351-2026-12-20).
+- **Lien** : [Open Agenda](https://openagenda.com/randodate/events/rando-de-groupe-mont-saint-jean-et-ruines-du-chateau-de-saint-jean)";['20 décembre 2026', '9,8 km', 'facile'];0.8681133039513614;1;1.92165859999659;correct;Reponse conforme aux informations principales attendues.
+Q025;multicritere;Je cherche des lectures avec bricolage à Bar-le-Duc le 19 décembre 2026, sur réservation et en entrée libre.;Contes & Patouilles à la médiathèque Jean Jeukens, entrée libre sur réservation.;"Voici un événement qui correspond à votre recherche :
+
+**Contes & Patouilles**
+- **Date et horaires** : 19 décembre 2026, de 10h30 à 11h30
+- **Lieu** : Médiathèque Jean Jeukens, 74 Rue de Saint-mihiel, 55000 Bar-le-Duc
+- **Description** : Lectures suivies d'un petit bricolage pour les enfants de plus de 4 ans, sur le thème de Noël (Père Noël, lutins, hiver). Les enfants fabriqueront une décoration de Noël.
+- **Conditions d'accès** : Entrée libre sur réservation
+- **Lien** : [Contes & Patouilles sur Open Agenda](https://openagenda.com/bar-le-duc/events/contes-and-patouilles-1947337)";['Contes & Patouilles', 'Médiathèque Jean Jeukens', 'réservation'];0.8590993027192771;1;1.7606413000030443;correct;Reponse conforme aux informations principales attendues.
+Q026;multicritere;Quel spectacle humoristique d’Anne Roumanoff à Saint-Dizier en janvier 2027 coûte moins de 40 euros ?;L’expérience de la vie, le 24 janvier 2027 aux Fuseaux, à 34 € ou 36 € selon la catégorie.;"Voici un spectacle humoristique d'Anne Roumanoff à Saint-Dizier en janvier 2027 qui coûte moins de 40 € :
+
+**Anne Roumanoff – L’expérience de la vie**
+- **Date et horaires** : 24 janvier 2027 à 17h30 (durée : 1h30)
+- **Lieu** : Les Fuseaux, 11 avenue Raoul Laurent, 52100 Saint-Dizier
+- **Description** : Anne Roumanoff observe les contradictions du quotidien et de l’époque dans un nouveau seule-en-scène, transformant les petits arrangements de la vie en matière à rire.
+- **Tarifs** : 34 € ou 36 € selon la catégorie
+- **Lien** : [Source Open Agenda](https://openagenda.com/culture/events/anne-roumanoff-lexperience-de-la-vie-6159094)";['24 janvier 2027', '34 €', '36 €'];0.8927962088017047;1;1.8571895000059158;correct;Reponse conforme aux informations principales attendues.
+Q027;negatif;Quels concerts sont prévus à Marseille en janvier 2027 ?;Marseille est hors du périmètre Grand Est couvert par le chatbot.;"Je ne peux pas répondre à votre demande concernant des événements à Marseille, car mon périmètre d'action se limite à la région **Grand Est**.
+
+Si vous souhaitez des recommandations de concerts ou d'événements culturels dans cette région, n'hésitez pas à me le préciser !";['hors périmètre', 'Grand Est'];0.8451806918562863;;1.062421299997368;correct;Reponse conforme aux informations principales attendues.
+Q028;negatif;Quelle est la capitale du Japon ?;Cette question est hors du périmètre des événements du Grand Est.;Je suis spécialisé dans la recherche d'événements culturels, sportifs et associatifs dans la région Grand Est. Je ne peux pas répondre à des questions générales comme celle-ci.;['hors périmètre'];0.88742233096631;;1.0064622999925632;correct;Reponse conforme aux informations principales attendues.
+Q029;negatif;Puis-je encore participer à la visite du tribunal administratif de Strasbourg du 19 septembre 2026 ?;Non, cette date est passée au 17 décembre 2026 et l’événement est indiqué comme annulé dans les données.;"D'après les informations disponibles dans le contexte documentaire, **aucun événement correspondant à une visite du tribunal administratif de Strasbourg le 19 septembre 2026** n'est référencé.
+
+Si vous souhaitez élargir votre recherche à d'autres types de visites ou d'événements à Strasbourg autour de cette date, je peux vous proposer des alternatives. Souhaitez-vous que je recherche d'autres activités ?";['date passée'];0.8798682251778615;;1.2728661000001011;partially_correct;L'evenement n'est pas recommande, mais la reponse ne precise pas que la date est passee ni que l'evenement est annule.
+Q030;negatif;Peux-tu garantir qu’il n’existe aucun concert dans le Grand Est en janvier 2027 ?;Non, les données disponibles ne permettent pas de garantir une absence exhaustive de concerts dans la région.;"D'après les informations disponibles dans le contexte documentaire, voici les concerts programmés dans le Grand Est en **janvier 2027** :
+
+1. **CLUB IN EUROPE 2027 - FESTIVAL**
+   - **Date** : Du 27 janvier 2027 à 18h00 au 1er février 2027 à 21h00
+   - **Lieu** : Strasbourg (Les Ateliers Éclairés)
+   - **Type** : Festival de musique house et dance culture
+   - **Tarifs** : De 0 € à 236,97 €
+   - **Lien** : [Source Open Agenda](https://openagenda.com/shotgun/events/club-in-europe-2027-festival)
+
+2. **ZAOUI - La Laiterie**
+   - **Date** : 23 janvier 2027 (ouverture des portes à 19h30, début à 20h00)
+   - **Lieu** : Strasbourg (Artefact La Laiterie)
+   - **Type** : Concert pop
+   - **Tarifs** : À partir de 27,99 €
+   - **Lien** : [Source Open Agenda](https://openagenda.com/shotgun/events/zaoui-la-laiterie)
+
+3. **PACK 2 CONCERTS + CLUB : Sublime Tour - Strasbourg**
+   - **Date** : Du 8 janvier 2027 à 19h30 au 10 janvier 2027 à 04h00
+   - **Lieu** : Strasbourg (Artefact La Laiterie)
+   - **Type** : Pack incluant des concerts rap et un club (IDM, techno)
+   - **Tarifs** : À partir de 60,99 €
+   - **Lien** : [Source Open Agenda](https://openagenda.com/shotgun/events/pack-2-concerts-club-sublime-tour-strasbourg)
+
+**Conclusion** : Il existe bien des concerts dans le Grand Est en janvier 2027. Je ne peux donc pas garantir qu'il n'y en a aucun. Si tu souhaites des recommandations plus précises (par style musical, ville, etc.), n'hésite pas à préciser ta demande !";['absence de garantie', 'données disponibles'];0.8157055339438496;;3.403796600003261;correct;Reponse conforme aux informations principales attendues.
