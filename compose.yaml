@@ -1,0 +1,42 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: puls-events:0.6.0
+    container_name: puls-events-api
+
+    restart: unless-stopped
+
+    env_file:
+      - .env
+
+    environment:
+      API_HOST: "0.0.0.0"
+      API_PORT: "8000"
+      EMBEDDING_DEVICE: "cpu"
+      FAISS_INDEX_PATH: "/app/vectorstore/faiss"
+      RAG_DATA_PATH: "/app/data"
+      HF_HOME: "/app/.cache/huggingface"
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    volumes:
+      - ./vectorstore:/app/vectorstore
+      - ./data:/app/data
+      - huggingface_cache:/app/.cache/huggingface
+
+    cpus: 2.0
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  huggingface_cache:

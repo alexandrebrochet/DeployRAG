@@ -1,0 +1,36 @@
+# ==================================================
+# Puls-Events - Docker Linux
+# Python 3.12
+# ==================================================
+
+# Orchestration RAG
+langchain==1.5.2
+langchain-core==1.9.2
+langchain-huggingface==1.3.0
+langchain-mistralai==1.2.0
+langchain-text-splitters==1.2.0
+langsmith==0.16.9
+
+# Modeles et vectorisation
+mistralai==3.11.0
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+transformers==5.26.0
+huggingface-hub==2.6.0
+
+# Collecte et traitement des donnees
+numpy==2.5.5
+pandas==3.1.2
+requests==2.34.2
+beautifulsoup4==4.15.0
+
+# API REST
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+httpx==0.29.0
+
+# Configuration
+python-dotenv==1.2.4
+tzdata==2026.6

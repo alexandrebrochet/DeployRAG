@@ -1,0 +1,46 @@
+# Git
+.git/
+.github/
+
+# Environnements Python
+.venv/
+.venv-test/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Caches Python
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Donnees et index
+data/
+vectorstore/
+backups/
+models/
+.cache/
+
+# Evaluation et tests
+results/
+tests/
+
+# Documents
+Documents_perso/
+*.pdf
+*.pptx
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.log
+*.tmp
