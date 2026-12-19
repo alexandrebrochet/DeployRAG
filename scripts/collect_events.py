@@ -50,7 +50,12 @@ MAX_EVENTS = int(
     os.getenv("OPENAGENDA_MAX_EVENTS", "0")
 )
 
-OUTPUT_FILE = ROOT_DIR / "data" / "raw" / "events.json"
+DATA_ROOT = ROOT_DIR / os.getenv(
+    "RAG_DATA_PATH",
+    "data"
+)
+
+OUTPUT_FILE = DATA_ROOT / "raw" / "events.json"
 
 
 def build_filter():

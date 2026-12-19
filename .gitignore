@@ -55,3 +55,6 @@ Desktop.ini
 
 # Documents personnels
 Documents_perso/
+
+# Local reference backups
+/backups/

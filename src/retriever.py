@@ -228,18 +228,25 @@ class OpenAgendaRetriever(BaseRetriever):
 
 
 def create_retriever(
-    k: int = TOP_K
+    k: int = TOP_K,
+    index_dir: Path | None = None
 ) -> OpenAgendaRetriever:
     """
     Charge l'index FAISS, les metadonnees
     et le modele d'embeddings.
     """
 
-    index = faiss.read_index(
-        str(INDEX_DIR / "index.faiss")
+    index_dir = (
+        Path(index_dir)
+        if index_dir is not None
+        else INDEX_DIR
     )
 
-    with (INDEX_DIR / "metadata.json").open(
+    index = faiss.read_index(
+        str(index_dir / "index.faiss")
+    )
+
+    with (index_dir / "metadata.json").open(
         "r",
         encoding="utf-8"
     ) as file:

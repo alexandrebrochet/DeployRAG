@@ -31,13 +31,13 @@ CHUNK_SIZE = 400
 CHUNK_OVERLAP = 50
 MODEL_MAX_TOKENS = 512
 
-INPUT_FILE = (
-    ROOT_DIR / "data" / "processed" / "events.json"
+DATA_ROOT = ROOT_DIR / os.getenv(
+    "RAG_DATA_PATH",
+    "data"
 )
 
-OUTPUT_FILE = (
-    ROOT_DIR / "data" / "processed" / "chunks.json"
-)
+INPUT_FILE = DATA_ROOT / "processed" / "events.json"
+OUTPUT_FILE = DATA_ROOT / "processed" / "chunks.json"
 
 
 def count_tokens(text, tokenizer):
@@ -238,13 +238,6 @@ def main():
         splitter
     )
 
-    reusable_count = sum(
-        chunk["reuse_embedding"]
-        for chunk in chunks
-    )
-
-    new_count = len(chunks) - reusable_count
-
     distribution = Counter(
         chunk["event_id"]
         for chunk in chunks
@@ -264,8 +257,7 @@ def main():
         f"{sum(n > 1 for n in distribution.values())}"
     )
 
-    print(f"Embeddings reutilisables : {reusable_count}")
-    print(f"Nouveaux embeddings : {new_count}")
+    print(f"Embeddings a generer : {len(chunks)}")
 
     print(
         f"Longueur maximale : "

@@ -13,14 +13,17 @@
     "median_response_seconds": 1.4336725499961176,
     "loading_seconds": 26.79999250000401,
     "qualitative_evaluation": {
-      "annotation_status": "pending_human_validation",
+      "annotation_status": "human_validated",
       "total": 30,
       "correct": 27,
       "partially_correct": 1,
       "incorrect": 2,
       "accuracy": 0.9,
       "partial_rate": 0.03333333333333333,
-      "error_rate": 0.06666666666666667
+      "error_rate": 0.06666666666666667,
+      "validated_by": "Alexandre Brochet",
+      "validated_at": "2026-12-19T11:28:49.216840+01:00",
+      "validation_method": "Relecture assistee par IA et validation humaine des annotations proposees."
     }
   },
   "results": [

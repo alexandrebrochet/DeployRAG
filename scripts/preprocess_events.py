@@ -26,8 +26,13 @@ load_dotenv(ROOT_DIR / ".env")
 
 REGION = os.getenv("OPENAGENDA_REGION", "Grand Est")
 
-INPUT_FILE = ROOT_DIR / "data" / "raw" / "events.json"
-OUTPUT_FILE = ROOT_DIR / "data" / "processed" / "events.json"
+DATA_ROOT = ROOT_DIR / os.getenv(
+    "RAG_DATA_PATH",
+    "data"
+)
+
+INPUT_FILE = DATA_ROOT / "raw" / "events.json"
+OUTPUT_FILE = DATA_ROOT / "processed" / "events.json"
 
 
 # Correspondance des colonnes Open Agenda

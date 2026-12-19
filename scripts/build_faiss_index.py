@@ -22,7 +22,12 @@ ROOT_DIR = Path(__file__).resolve().parents[1]
 
 load_dotenv(ROOT_DIR / ".env")
 
-DATA_DIR = ROOT_DIR / "data" / "processed"
+DATA_ROOT = ROOT_DIR / os.getenv(
+    "RAG_DATA_PATH",
+    "data"
+)
+
+DATA_DIR = DATA_ROOT / "processed"
 
 INDEX_DIR = ROOT_DIR / os.getenv(
     "FAISS_INDEX_PATH",

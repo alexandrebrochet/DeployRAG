@@ -1,15 +1,16 @@
-
 # ==================================================
 # RagLLM - Puls-Events
 # Python 3.12.10
+# Version 0.5.0
 # ==================================================
 
 # Orchestration RAG
-langchain
-langchain-core
+langchain==1.5.2
+langchain-core==1.9.2
 langchain-huggingface
 langchain-mistralai==1.2.0
 langchain-text-splitters
+langsmith==0.16.9
 
 # Modeles et vectorisation
 mistralai==3.11.0
@@ -23,15 +24,19 @@ requests
 beautifulsoup4
 
 # API REST
-fastapi
-uvicorn[standard]
-pydantic
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
 pydantic-settings
 
 # Configuration
 python-dotenv
 
-# Tests et evaluation
+# Tests
 pytest
 pytest-cov
-httpx
+httpx==0.29.0
+
+# Evaluation RAG
+ragas==0.4.4
+openai
